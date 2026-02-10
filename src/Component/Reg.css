@@ -1,0 +1,19 @@
+.reg-form{
+  max-width:720px;
+  margin:28px auto;
+  background-color: aqua;
+}
+
+@media (max-width:576px){
+  .reg-form{ padding: 8px }
+}
+
+.card { background: #f8f9fb; }
+
+.invalid-feedback { font-size: 0.9rem; }
+
+pre.small { max-height:200px; overflow:auto; }
+
+.reg-form {
+    background-color: aqua;
+}
